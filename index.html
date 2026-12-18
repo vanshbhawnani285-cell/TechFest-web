@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: linear-gradient(-45deg,#667eea,#764ba2,#4facfe);
+            height: 100vh;
+            background-size: 400% 400%;
+            animation: slide 5s infinite ease;
+            overflow: hidden;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            font-family: Georgia, "Times New Roman", serif;
+            text-align: center;
+           }
+           @keyframes slide {
+            0%,100%{
+                background-position: 0% 50%;
+            }
+            50%{
+                background-position: 50% 100%;
+            }
+            
+           }
+           body::before{
+            content: "";
+            height: 300px;
+            width: 300px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.4);
+            position: absolute;
+            left: -5%;
+            top: -5%;
+           }
+           body::after{
+            content: "";
+            height: 300px;
+            width: 300px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.4);
+            position: absolute;
+            right: -5%;
+            bottom: -5%;
+ }
+ h1{
+    /* height: 50px; */
+    font-size: 100px;
+    margin-top: 200px;
+    color: white;
+ }
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* body {
+} */
+
+.event-container {
+  padding: 40px 20px;
+  max-width: 800px;
+  width: 100%;
+}
+
+.subtitle-top {
+  font-size: 1.1rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-top: 0px;
+  margin-bottom: 10px;
+}
+
+.main-title {
+  font-size: 5rem;
+  font-weight: bold;
+  line-height: 1.1;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 35px;
+  margin-bottom: 50px;
+}
+
+.countdown-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+.event-details {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.time-box {
+  background-color: rgba(255, 255, 255, 0.35);
+  width: 120px;
+  height: 125px;
+  border-radius: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.date-box {
+  background-color: #fff;
+  color: black;
+  width: 130px;
+  height: 50px;
+  border-radius: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius:50px;
+}
+
+.time-box .number {
+  font-size: 2.3rem;
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+.time-box .label {
+  font-size: 0.95rem;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+
+.event-details p {
+  font-size: 1.65rem;
+  font-weight: bold;
+  margin-bottom: 35px;
+}
+
+.event-details p:last-child {
+  margin-bottom: 0;
+}
+
+/* Responsive adjustments for smaller screens */
+@media (max-width: 600px) {
+  .main-title {
+    font-size: 3.2rem;
+  }
+  .tagline {
+    font-size: 1.3rem;
+  }
+  .time-box {
+    width: 95px;
+    height: 105px;
+    border-radius: 20px;
+  }
+  .event-details p {
+    font-size: 1.3rem;
+  }
+}
+    </style>
+</head>
+<body>
+    <main class="event-container">
+    <p class="subtitle-top">ANNUAL EVENT</p>
+    <h1 class="main-title">Tech Fest 2026</h1>
+    <p class="tagline">Coding, Design &amp; Creativity</p>
+
+    <div class="countdown-wrapper">
+      <div class="time-box">
+        <span class="number">12</span>
+        <span class="label">DAYS</span>
+      </div>
+      <div class="time-box">
+        <span class="number">8</span>
+        <span class="label">HOURS</span>
+      </div>
+      <div class="time-box">
+        <span class="number">45</span>
+        <span class="label">MINUTES</span>
+      </div>
+    </div>
+
+    <div class="event-details">
+       <div class="date-box">
+        <span> 30 Dec 2026</span>
+      </div>
+      <div class="date-box">
+        <span>10:00 A.M</span>
+         
+      </div>
+      <div class="date-box">
+        <span>Main Hall</span>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
+
+    
+</body>
+</html>
